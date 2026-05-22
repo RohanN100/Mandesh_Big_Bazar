@@ -1,0 +1,75 @@
+﻿
+> grocery-frontend@0.0.0 lint
+> eslint .
+
+
+C:\Users\gorer\OneDrive\Desktop\IT Vedant Final-Project\grocery-frontend\src\components\LoginModal.jsx
+  4:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\gorer\OneDrive\Desktop\IT Vedant Final-Project\grocery-frontend\src\context\AuthContext.jsx
+  111:17  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\gorer\OneDrive\Desktop\IT Vedant Final-Project\grocery-frontend\src\context\CartContext.jsx
+  51:17  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\gorer\OneDrive\Desktop\IT Vedant Final-Project\grocery-frontend\src\pages\AdminCategories.jsx
+  30:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  28 |
+  29 |   useEffect(() => {
+> 30 |     fetchCategories();
+     |     ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  31 |   }, []);
+  32 |
+  33 |   const handleSubmit = async (e) => {  react-hooks/set-state-in-effect
+
+C:\Users\gorer\OneDrive\Desktop\IT Vedant Final-Project\grocery-frontend\src\pages\AdminDashboard.jsx
+  24:9  error  'navigate' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\gorer\OneDrive\Desktop\IT Vedant Final-Project\grocery-frontend\src\pages\AdminHome.jsx
+  18:10  error  'useAuth' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   no-unused-vars
+  20:51  error  'Icon' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 no-unused-vars
+  48:5   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  46 |
+  47 |   useEffect(() => {
+> 48 |     fetchAnalytics();
+     |     ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  49 |   }, []);
+  50 |
+  51 |   const stats = [  react-hooks/set-state-in-effect
+
+C:\Users\gorer\OneDrive\Desktop\IT Vedant Final-Project\grocery-frontend\src\pages\AdminProducts.jsx
+  44:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  42 |
+  43 |   useEffect(() => {
+> 44 |     fetchProducts();
+     |     ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  45 |   }, []);
+  46 |
+  47 |   const handleToggleStatus = (id) => {  react-hooks/set-state-in-effect
+
+C:\Users\gorer\OneDrive\Desktop\IT Vedant Final-Project\grocery-frontend\src\pages\OAuthSuccess.jsx
+  48:6  warning  React Hook useEffect has missing dependencies: 'navigate', 'params', and 'setUser'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+Γ£û 10 problems (9 errors, 1 warning)
+

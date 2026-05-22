@@ -1,0 +1,21 @@
+export const categories = [
+  { id: 'fruits-vegetables', name: "Fruits & Vegetables", image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=300&q=80", color: "bg-green-50" },
+  { id: 'grocery-kirana', name: "Grocery (Kirana / Staples)", image: "https://images.unsplash.com/photo-1606132924040-41cb76b88b43?auto=format&fit=crop&w=300&q=80", color: "bg-orange-50" },
+  { id: 'snacks-namkeen', name: "Snacks & Namkeen", image: "https://images.unsplash.com/photo-1599490659213-e2b9527bd087?auto=format&fit=crop&w=300&q=80", color: "bg-yellow-50" },
+  { id: 'beverages', name: "Beverages", image: "https://images.unsplash.com/photo-1590487988256-9ed24133863e?auto=format&fit=crop&w=300&q=80", color: "bg-pink-50" },
+  { id: 'dairy-products', name: "Dairy Products", image: "https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=300&q=80", color: "bg-blue-50" },
+  { id: 'ready-to-cook', name: "Ready to Cook", image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=300&q=80", color: "bg-red-50" },
+  { id: 'ready-to-eat', name: "Ready to Eat", image: "https://images.unsplash.com/photo-1563280053-2bf530517fcd?auto=format&fit=crop&w=300&q=80", color: "bg-rose-50" },
+  { id: 'baby-products', name: "Baby Products", image: "https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=300&q=80", color: "bg-teal-50" },
+  { id: 'household-essentials', name: "Household Essentials", image: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=300&q=80", color: "bg-indigo-50" },
+  { id: 'cleaning-supplies', name: "Cleaning Supplies", image: "https://images.unsplash.com/photo-1584820927498-cafe2c1c6e14?auto=format&fit=crop&w=300&q=80", color: "bg-cyan-50" },
+  { id: 'feminine-care', name: "Feminine Care", image: "https://images.unsplash.com/photo-1626071465223-bd7dbabdecf0?auto=format&fit=crop&w=300&q=80", color: "bg-fuchsia-50" },
+  { id: 'health-medicines', name: "Health & Medicines", image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=300&q=80", color: "bg-red-100" },
+  { id: 'personal-care', name: "Personal Care", image: "https://images.unsplash.com/photo-1629363447545-0d046f41e57c?auto=format&fit=crop&w=300&q=80", color: "bg-lime-50" },
+  { id: 'stationery', name: "Stationery", image: "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?auto=format&fit=crop&w=300&q=80", color: "bg-yellow-100" },
+  { id: 'skin-care', name: "Skin Care", image: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=300&q=80", color: "bg-amber-50" },
+  { id: 'oral-care', name: "Oral Care", image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=300&q=80", color: "bg-sky-50" },
+  { id: 'mens-grooming', name: "Men’s Grooming", image: "https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=300&q=80", color: "bg-slate-100" },
+  { id: 'creams-lotions', name: "Creams & Lotions", image: "https://images.unsplash.com/photo-1615397323351-f0a1eaacdeeb?auto=format&fit=crop&w=300&q=80", color: "bg-rose-100" },
+  { id: 'crockery-kitchenware', name: "Crockery & Kitchenware", image: "https://images.unsplash.com/photo-1581622558667-3419a8dc5f83?auto=format&fit=crop&w=300&q=80", color: "bg-stone-100" }
+];

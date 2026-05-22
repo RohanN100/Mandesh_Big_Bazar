@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hunter: #2b5c3f;
+  --color-hunter-light: #3a7551;
+  --color-accent: #f59e0b; 
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/80 backdrop-blur-md border-b border-white/20;
+  }
+}
